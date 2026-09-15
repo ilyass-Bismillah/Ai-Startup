@@ -30,7 +30,7 @@ const HeroSection = () => {
       </div>
       <div className="flex justify-center relative -top-10 px-5">
         <div className="bg-[#622A9A] blur-3xl mx-auto opacity-80 md:w-250 md:h-140 w-100 h-20 absolute -top-10 z-0" />
-        <img src="/src/assets/dashboard.png" alt="dashboard" className="z-50" />
+        <img src="/dashboard.png" alt="dashboard" className="z-50" />
       </div>
     </div>
   );

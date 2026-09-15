@@ -9,7 +9,7 @@ const Skills = () => {
       <div className="flex flex-col md:flex-row gap-5 2xl:max-w-7xl lg:max-w-5xl md:max-w-3xl max-w-sm mx-auto">
         <div className="flex flex-col border rounded-lg lg:w-3/12 relative lg:py-10">
           <img
-            src="/src/assets/Visual.png"
+            src="/Visual.png"
             alt=""
             className="w-70 object-cover mx-auto mb-25 lg:mb-0"
           />
@@ -22,7 +22,7 @@ const Skills = () => {
         </div>
         <div className="lg:w-3/4 relative bg-linear-to-b h-full from-[#000000] to-[#371866] rounded-lg py-10">
           <img
-            src="/src/assets/AppWide1.png"
+            src="/AppWide1.png"
             alt=""
             className="object-contain mx-auto opacity-50"
           />
@@ -39,7 +39,7 @@ const Skills = () => {
       <div className="flex md:flex-row-reverse flex-col gap-5 2xl:max-w-7xl lg:max-w-5xl md:max-w-3xl max-w-sm mx-auto mt-10">
         <div className="flex flex-col border rounded-lg lg:w-3/12 relative lg:py-10">
           <img
-            src="/src/assets/Visual1.png"
+            src="/Visual1.png"
             alt=""
             className="w-50 object-cover mx-auto mb-30 lg:mb-0"
           />
@@ -52,7 +52,7 @@ const Skills = () => {
         </div>
         <div className="lg:w-3/4 relative bg-linear-to-b h-full from-[#000000] to-[#371866] rounded-lg py-10">
           <img
-            src="/src/assets/AppWide2.png"
+            src="/AppWide2.png"
             alt=""
             className="object-contain mx-auto opacity-50"
           />

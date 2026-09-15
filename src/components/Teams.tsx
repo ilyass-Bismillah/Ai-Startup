@@ -1,12 +1,12 @@
 const images = [
-  { src: "/src/assets/acme1.png" },
-  { src: "/src/assets/acme2.png" },
-  { src: "/src/assets/acme3.png" },
-  { src: "/src/assets/acme4.png" },
-  { src: "/src/assets/acme5.png" },
-  { src: "/src/assets/acme6.png" },
-  { src: "/src/assets/acme7.png" },
-  { src: "/src/assets/acme8.png" },
+  { src: "/acme1.png" },
+  { src: "/acme2.png" },
+  { src: "/acme3.png" },
+  { src: "/acme4.png" },
+  { src: "/acme5.png" },
+  { src: "/acme6.png" },
+  { src: "/acme7.png" },
+  { src: "/acme8.png" },
 ];
 const Teams = () => {
   return (

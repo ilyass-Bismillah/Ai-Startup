@@ -14,8 +14,8 @@ const Testimonials = () => {
           <div className="relative">
             <div className="absolute top-0 h-px w-90 -left-1/3 lg:-left-1/2 bg-linear-to-r from-transparent via-gray-300 to-transparent" />
             <div className="absolute left-0 -top-1/2 h-100 w-px bg-linear-to-b from-transparent via-gray-300 to-transparent" />
-            <img src="/src/assets/Avatar.png" alt="" />
-            <div className="absolute right-0 -top-1/2 h-100 w-px bg-linear-to-b from-transparent via-gray-300 to-transparent" />     
+            <img src="/Avatar.png" alt="" />
+            <div className="absolute right-0 -top-1/2 h-100 w-px bg-linear-to-b from-transparent via-gray-300 to-transparent" />
             <div className="absolute bottom-0 h-px w-90 -left-1/3 lg:-left-1/2 bg-linear-to-r from-transparent via-gray-300 to-transparent" />
             <div className="bg-[#622A9A] blur-3xl mx-auto opacity-50 w-80 h-50 absolute top-0 -left-10 z-0" />
           </div>
